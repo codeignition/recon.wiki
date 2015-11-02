@@ -8,7 +8,7 @@ Welcome to the Recon wiki!
 There are 3 components to Recon:
 * recond
 * marksman
-* frontend
+* muzzle
 
 ### recond
 
@@ -18,6 +18,6 @@ recond is the daemon that runs on the machines. It is written in Go to have a li
 
 marksman is the master server that aggregates the data collected from different recond agents. It also exposes an HTTP API that is consumed by the frontend.
 
-### frontend
+### muzzle
 
-The frontend is the web app / UI of the recon app. It is written as a Single Page Application using ReactJS.
+Muzzle is the web app / UI of recon. It is a Single Page Application written using ReactJS.
